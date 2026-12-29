@@ -1,0 +1,11 @@
+{
+    "server":  true,
+    "bind_addr":  "172.20.0.4",
+    "client_addr":  "0.0.0.0",
+    "bootstrap_expect":  3,
+    "data_dir":  "/consul/data",
+    "ui_config":  {
+                      "enabled":  true
+                  },
+    "node_name":  "consulserver01"
+}

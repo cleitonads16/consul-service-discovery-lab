@@ -1,0 +1,5 @@
+.env
+.env.*
+!.env.example
+servers/*-data/
+*.log
